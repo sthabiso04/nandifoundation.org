@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="RurCNcZwT3-8442zVnrz8ZHEyJcIa7BmypLZdfXIAoQ" />
+    <title>Nandi Foundation - Empowering Through Culture, Heritage, and Education</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --warm-red: #C5341F;
+            --earth-brown: #8B4513;
+            --warm-orange: #FF8C42;
+            --deep-maroon: #722F37;
+            --cream: #F5F5DC;
+        }
+        
+        .font-heading { font-family: 'Playfair Display', serif; }
+        .font-body { font-family: 'Open Sans', sans-serif; }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--deep-maroon) 0%, var(--warm-red) 50%, var(--warm-orange) 100%);
+        }
+        
+        .scroll-smooth { scroll-behavior: smooth; }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .program-card {
+            background: linear-gradient(145deg, var(--cream) 0%, #ffffff 100%);
+            border-left: 4px solid var(--primary-gold);
+        }
+        
+        .program-card:hover {
+            border-left-color: var(--warm-red);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(45deg, var(--primary-gold), var(--warm-orange));
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+            height: 2px;
+            margin: 4rem auto;
+            width: 100px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 2.5rem; }
+            .hero-text p { font-size: 1.1rem; }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .contact-form input, .contact-form textarea {
+            border: 2px solid #e5e5e5;
+            transition: border-color 0.3s ease;
+        }
+        
+        .contact-form input:focus, .contact-form textarea:focus {
+            border-color: var(--primary-gold);
+            outline: none;
+        }
+    </style>
+</head>
+<body class="font-body scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white bg-opacity-95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="font-heading text-2xl font-bold" style="color: var(--deep-maroon);">
+                    Nandi Foundation
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="text-gray-700 hover:text-yellow-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-yellow-600 transition-colors">About</a>
+                    <a href="#programs" class="text-gray-700 hover:text-yellow-600 transition-colors">Programs</a>
+                    <a href="#events" class="text-gray-700 hover:text-yellow-600 transition-colors">Events</a>
+                    <a href="#contact" class="text-gray-700 hover:text-yellow-600 transition-colors">Get Involved</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center relative">
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <div class="container mx-auto px-6 text-center relative z-10 hero-text">
+            <h1 class="font-heading text-6xl font-bold text-white mb-6 animate-fade-in">
+                Nandi Foundation
+            </h1>
+            <p class="text-xl text-white mb-12 max-w-3xl mx-auto leading-relaxed animate-fade-in">
+                Empowering Through Culture, Heritage, and Education
+            </p>
+            <div class="space-x-6">
+                <a href="#programs" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                    Explore Our Work
+                </a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold inline-block hover:bg-white hover:text-gray-800 transition-all">
+                    Get Involved
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold mb-4" style="color: var(--deep-maroon);">About Us</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <!-- Our Story -->
+                <div class="animate-fade-in">
+                    <h3 class="font-heading text-3xl font-semibold mb-6" style="color: var(--warm-red);">Our Story</h3>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        The Nandi Foundation was established to honor the legacy of Princess Nandi, mother of the great Zulu King Shaka. Her strength, wisdom, and dedication to her community serve as the foundation of our mission.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        We believe in the power of cultural preservation, education, and community empowerment to create lasting positive change. Through our programs, we strive to connect our heritage with modern opportunities.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Our work spans across communities, focusing on youth development, women's empowerment, and cultural education that bridges traditional wisdom with contemporary skills.
+                    </p>
+                </div>
+
+                <!-- Vision, Mission, Impact Cards -->
+                <div class="space-y-6">
+                    <div class="card-hover bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-eye text-3xl mr-4" style="color: var(--primary-gold);"></i>
+                            <h4 class="font-heading text-xl font-semibold" style="color: var(--deep-maroon);">Vision</h4>
+                        </div>
+                        <p class="text-gray-700">
+                            A world where African heritage and culture are celebrated, preserved, and used as a foundation for community empowerment and sustainable development.
+                        </p>
+                    </div>
+
+                    <div class="card-hover bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-bullseye text-3xl mr-4" style="color: var(--warm-red);"></i>
+                            <h4 class="font-heading text-xl font-semibold" style="color: var(--deep-maroon);">Mission</h4>
+                        </div>
+                        <p class="text-gray-700">
+                            To empower individuals and communities through culturally-rooted education, mentorship, and celebration of African heritage, fostering personal growth and social transformation.
+                        </p>
+                    </div>
+
+                    <div class="card-hover bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-chart-line text-3xl mr-4" style="color: var(--warm-orange);"></i>
+                            <h4 class="font-heading text-xl font-semibold" style="color: var(--deep-maroon);">Impact</h4>
+                        </div>
+                        <p class="text-gray-700">
+                            Over 5,000 young people empowered, 200+ community leaders developed, and countless families strengthened through our cultural and educational initiatives.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold mb-4" style="color: var(--deep-maroon);">Our Programs</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Empowering communities through targeted programs that celebrate heritage while building modern skills and leadership capabilities.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Khula Ndoda -->
+                <div class="program-card card-hover p-8 rounded-lg shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-male text-5xl mb-4" style="color: var(--primary-gold);"></i>
+                        <h3 class="font-heading text-2xl font-semibold mb-2" style="color: var(--deep-maroon);">Khula Ndoda</h3>
+                        <p class="text-sm font-semibold" style="color: var(--warm-red);">Empowering Young Men</p>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        A comprehensive program focused on developing leadership, responsibility, and cultural pride among young men. Through mentorship, skills development, and traditional teachings, we guide them toward becoming positive community leaders.
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Leadership workshops</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Mentorship programs</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Cultural education</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Skills development</li>
+                    </ul>
+                </div>
+
+                <!-- Kula Ntombazane -->
+                <div class="program-card card-hover p-8 rounded-lg shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-female text-5xl mb-4" style="color: var(--warm-red);"></i>
+                        <h3 class="font-heading text-2xl font-semibold mb-2" style="color: var(--deep-maroon);">Kula Ntombazane</h3>
+                        <p class="text-sm font-semibold" style="color: var(--warm-red);">Empowering Young Women</p>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Dedicated to empowering young women and girls through education, life skills, and cultural awareness. We focus on building confidence, leadership abilities, and providing opportunities for personal and academic growth.
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Educational support</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Life skills training</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Confidence building</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Career guidance</li>
+                    </ul>
+                </div>
+
+                <!-- Isithangami soMama -->
+                <div class="program-card card-hover p-8 rounded-lg shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-users text-5xl mb-4" style="color: var(--warm-orange);"></i>
+                        <h3 class="font-heading text-2xl font-semibold mb-2" style="color: var(--deep-maroon);">Isithangami soMama</h3>
+                        <p class="text-sm font-semibold" style="color: var(--warm-red);">Women-Led Community Engagement</p>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        A powerful initiative that recognizes and harnesses the strength of women in community development. Through this program, women lead projects that create sustainable change and economic opportunities in their communities.
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Community projects</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Economic empowerment</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Leadership development</li>
+                        <li><i class="fas fa-check text-yellow-600 mr-2"></i>Social impact initiatives</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-20" style="background: linear-gradient(135deg, var(--cream) 0%, #f9f9f9 100%);">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold mb-4" style="color: var(--deep-maroon);">Our Annual Events</h2>
+                <div class="section-divider"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Join us in celebrating our rich cultural heritage through meaningful events that bring communities together.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- The Commemoration -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="p-8">
+                        <div class="flex items-center mb-6">
+                            <i class="fas fa-crown text-4xl mr-4" style="color: var(--primary-gold);"></i>
+                            <div>
+                                <h3 class="font-heading text-2xl font-semibold" style="color: var(--deep-maroon);">The Commemoration</h3>
+                                <p class="text-sm" style="color: var(--warm-red);">Honoring Princess Nandi</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            An annual celebration honoring the life and legacy of Princess Nandi, featuring traditional ceremonies, storytelling, and cultural performances that connect us to our roots and inspire future generations.
+                        </p>
+                        
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-calendar mr-3" style="color: var(--warm-red);"></i>
+                                <span>Otember 11th, 2025</span>
+                            </div>
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-map-marker-alt mr-3" style="color: var(--warm-red);"></i>
+                                <span>Evuma Community Hall, Eshowe</span>
+                            </div>
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-clock mr-3" style="color: var(--warm-red);"></i>
+                                <span>10:00 AM - 6:00 PM</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t pt-4">
+                            <h4 class="font-semibold mb-2" style="color: var(--deep-maroon);">Event Highlights:</h4>
+                            <ul class="text-gray-600 space-y-1">
+                                <li>• Traditional Zulu ceremonies</li>
+                                <li>• Historical storytelling sessions</li>
+                                <li>• Cultural exhibitions</li>
+                                <li>• Community tribute presentations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Igoma Festival -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="p-8">
+                        <div class="flex items-center mb-6">
+                            <i class="fas fa-music text-4xl mr-4" style="color: var(--warm-orange);"></i>
+                            <div>
+                                <h3 class="font-heading text-2xl font-semibold" style="color: var(--deep-maroon);">Igoma Festival</h3>
+                                <p class="text-sm" style="color: var(--warm-red);">Cultural Celebration</p>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            A vibrant celebration of African culture featuring traditional dance, music, and authentic cuisine. This festival brings together artists, performers, and community members in a joyous celebration of our shared heritage.
+                        </p>
+                        
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-calendar mr-3" style="color: var(--warm-red);"></i>
+                                <span>April 05, 2026</span>
+                            </div>
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-map-marker-alt mr-3" style="color: var(--warm-red);"></i>
+                                <span>Eshowe Sports club, Eshowe</span>
+                            </div>
+                            <div class="flex items-center text-gray-600">
+                                <i class="fas fa-clock mr-3" style="color: var(--warm-red);"></i>
+                                <span> Festival</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t pt-4">
+                            <h4 class="font-semibold mb-2" style="color: var(--deep-maroon);">Festival Features:</h4>
+                            <ul class="text-gray-600 space-y-1">
+                                <li>• Traditional dance performances</li>
+                                <li>• Live music concerts</li>
+                                <li>• Authentic African cuisine</li>
+                                <li>• Arts and crafts marketplace</li>
+                                <li>• Interactive cultural workshops</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold mb-4" style="color: var(--deep-maroon);">Community Voices</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-gray-50 p-6 rounded-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mb-4" style="color: var(--primary-gold);"></i>
+                        <p class="text-gray-700 italic mb-4">
+                            "The Khula Ndoda program transformed my perspective on leadership and gave me the confidence to make a positive impact in my community."
+                        </p>
+                        <h4 class="font-semibold" style="color: var(--deep-maroon);">Thabo M.</h4>
+                        <p class="text-sm text-gray-600">Program Graduate</p>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-gray-50 p-6 rounded-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mb-4" style="color: var(--primary-gold);"></i>
+                        <p class="text-gray-700 italic mb-4">
+                            "Through Kula Ntombazane, I discovered my potential and gained the skills needed to pursue my dreams. The foundation truly empowers young women."
+                        </p>
+                        <h4 class="font-semibold" style="color: var(--deep-maroon);">Nomsa K.</h4>
+                        <p class="text-sm text-gray-600">Youth Leader</p>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-gray-50 p-6 rounded-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-quote-left text-2xl mb-4" style="color: var(--primary-gold);"></i>
+                        <p class="text-gray-700 italic mb-4">
+                            "The Igoma Festival brings our community together in celebration of our beautiful heritage. It's a highlight of our year."
+                        </p>
+                        <h4 class="font-semibold" style="color: var(--deep-maroon);">Mama Sarah</h4>
+                        <p class="text-sm text-gray-600">Community Elder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Involved Section -->
+    <section id="contact" class="py-20" style="background: linear-gradient(135deg, var(--deep-maroon) 0%, var(--warm-red) 100%);">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold text-white mb-4">Get Involved</h2>
+                <div class="section-divider" style="background: linear-gradient(90deg, transparent, #ffffff, transparent);"></div>
+                <p class="text-white text-lg max-w-2xl mx-auto">
+                    Join us in our mission to empower communities through culture, heritage, and education. Your support makes a difference.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Call to Action Buttons -->
+                <div class="text-center md:text-left">
+                    <h3 class="font-heading text-2xl font-semibold text-white mb-8">Ways to Support</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-lg">
+                            <i class="fas fa-hands-helping text-3xl text-yellow-300 mb-4"></i>
+                            <h4 class="font-semibold text-white text-xl mb-2">Volunteer</h4>
+                            <p class="text-white text-opacity-90 mb-4">
+                                Share your skills and time to directly impact lives in our community programs.
+                            </p>
+                            <button class="bg-yellow-500 text-gray-800 px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition-colors">
+                                Join Our Team
+                            </button>
+                        </div>
+                        
+                        <div class="bg-white bg-opacity-10 backdrop-blur-sm p-6 rounded-lg">
+                            <i class="fas fa-heart text-3xl text-yellow-300 mb-4"></i>
+                            <h4 class="font-semibold text-white text-xl mb-2">Donate</h4>
+                            <p class="text-white text-opacity-90 mb-4">
+                                Your financial contribution helps us expand our reach and impact more lives.
+                            </p>
+                            <button class="bg-yellow-500 text-gray-800 px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition-colors">
+                                Donate Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm p-8 rounded-lg">
+                    <h3 class="font-heading text-2xl font-semibold text-white mb-6">Contact Us</h3>
+                    
+                    <form class="contact-form space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div>
+                            <input type="text" id="name" name="name" required
+                                   class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-90 text-gray-800 placeholder-gray-600"
+                                   placeholder="Your Name">
+                        </div>
+                        
+                        <div>
+                            <input type="email" id="email" name="email" required
+                                   class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-90 text-gray-800 placeholder-gray-600"
+                                   placeholder="Your Email">
+                        </div>
+                        
+                        <div>
+                            <textarea id="message" name="message" rows="4" required
+                                      class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-90 text-gray-800 placeholder-gray-600 resize-none"
+                                      placeholder="Your Message"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-yellow-500 text-gray-800 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                 <!-- Google Map Embed -->
+                    <div class="glass-effect p-4 rounded-lg">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.639445838213!2d-122.08674992464557!3d37.42199977136754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1709739234567!5m2!1sen!2sus"
+                            width="100%" 
+                            height="300" 
+                            style="border:0; border-radius: 8px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Description -->
+                <div class="md:col-span-2">
+                    <h3 class="font-heading text-2xl font-bold mb-4" style="color: var(--primary-gold);">
+                        Nandi Foundation
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        Empowering communities through culture, heritage, and education. Honoring the legacy of Princess Nandi while building a brighter future for all.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-2xl hover:text-yellow-400 transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4" style="color: var(--primary-gold);">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#programs" class="text-gray-300 hover:text-white transition-colors">Programs</a></li>
+                        <li><a href="#events" class="text-gray-300 hover:text-white transition-colors">Events</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-4" style="color: var(--primary-gold);">Contact Info</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-yellow-400"></i>
+                            <span class="text-gray-300">nandifoundation@nandifoundation.org</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-yellow-400"></i>
+                            <span class="text-gray-300">+27 78 020 9056</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3 text-yellow-400"></i>
+                            <span class="text-gray-300">Eshowe, South Africa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; 2024 Nandi Foundation. All rights reserved. | Empowering Through Culture, Heritage, and Education
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form validation and submission
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            // Basic validation
+            if (!name || !email || !message) {
+                alert('Please fill in all fields.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+            
+            // Success message (in a real application, this would submit to a server)
+            alert('Thank you for your message! We will get back to you soon.');
+            
+            // Reset form
+            event.target.reset();
+        }
+
+        // Add scroll-based animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const animateElements = document.querySelectorAll('.card-hover, .program-card');
+            animateElements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white');
+                nav.classList.remove('bg-opacity-95');
+            } else {
+                nav.classList.add('bg-opacity-95');
+                nav.classList.remove('bg-white');
+            }
+        });
+    </script>
+</body>
+</html>
